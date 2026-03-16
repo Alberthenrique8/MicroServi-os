@@ -1,0 +1,11 @@
+server:
+  port: 8081
+
+spring:
+    application:
+      name: cliente-service
+
+    datasource:
+    url: jdbc:postgresql://localhost:5432/clientedb
+    username: postgres
+    password: postgres
